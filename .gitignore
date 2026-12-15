@@ -1,0 +1,45 @@
+# ModelSim / QuestaSim
+work/
+transcript
+vsim.wlf
+*.wlf
+*.cr.mti
+*.mpf
+*.vstf
+modelsim.ini
+wlft*
+
+# Icarus Verilog / GTKWave / Waveforms
+*.vvp
+*.vcd
+*.lxt
+*.lxt2
+*.fst
+*.gtkw
+
+# Intel Quartus Prime
+db/
+incremental_db/
+simulation/
+output_files/
+greybox_tmp/
+*.qws
+*.rpt
+*.smsg
+*.summary
+*.done
+*.pin
+*.sof
+*.pof
+*.jdi
+*.sld
+
+# Backups, Logs & Temp Files
+*.bak
+*.log
+*.tmp
+sim_out/
+
+# OS Metadata
+.DS_Store
+Thumbs.db
